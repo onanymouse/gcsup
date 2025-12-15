@@ -1,0 +1,42 @@
+PANDUAN INSTALASI & PENGGUNAAN GENIEACS DASHBOARD
+
+1. INSTALASI
+   A. Install XAMPP:
+      - Download & Install XAMPP.
+      - Buka XAMPP Control Panel, Start module Apache.
+
+   B. Penempatan File:
+      - Masuk ke folder C:\xampp\htdocs\
+      - Buat folder bernama 'genieacs'.
+      - Masukkan semua file project ke dalam folder tersebut.
+      - Pastikan ada folder 'include' dan 'data' di dalamnya.
+
+   C. Konfigurasi:
+      - Buka file 'include/config.php' dengan Notepad/VS Code.
+      - Ubah GENIE_HOST ke IP Server GenieACS Anda (misal: 192.168.1.10).
+      - Sesuaikan GENIE_USER dan GENIE_PASS (Login NBI GenieACS).
+      - Sesuaikan SERVER_LAT dan SERVER_LNG (Koordinat kantor untuk peta).
+
+   D. Aktifkan cURL (Wajib):
+      - Buka C:\xampp\php\php.ini
+      - Cari ;extension=curl lalu hapus titik koma (;) di depannya.
+      - Restart Apache di XAMPP.
+
+2. PENGGUNAAN
+   A. Login:
+      - Buka Browser, ketik: http://localhost/genieacs/
+      - Login Default: admin / 123456 (Bisa diubah di config.php).
+
+   B. Dashboard:
+      - Cari Device: Ketik Username/IP/SN di kolom pencarian.
+      - Tambah Tag: Klik ikon Tag untuk memberi nama (misal: ODP-A).
+      - Ganti WiFi: Klik ikon Kunci (Kuning).
+      - Remote Web: Klik tombol Remote (jika IP public/bisa diakses).
+
+   C. Peta (Map):
+      - Klik tombol "Peta".
+      - Device akan muncul jika memiliki tag koordinat (Format: GPS:-7.x,110.x) atau VirtualParameters.coordinates.
+
+3. TROUBLESHOOTING
+   - Peta Blank? Pastikan PC terkoneksi internet.
+   - Gagal Simpan Tag? Pastikan folder 'data' memiliki izin tulis (writable).
